@@ -1,239 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Digital Bhoom Ads helps businesses grow with Google Ads, PPC management, lead generation and social media marketing. Based in Kadapa, Andhra Pradesh, India.">
-  <meta name="theme-color" content="#0b1020">
-  <title>Digital Bhoom Ads | Google Ads & Performance Marketing</title>
-  <link rel="icon" type="image/jpeg" href="assets/digital-bhoom-ads-logo.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#0b1020;--panel:#111a30;--panel2:#151f39;--text:#f5f7ff;--muted:#aab4ca;--purple:#8b5cf6;--cyan:#38d9e6;--line:rgba(255,255,255,.1);--white:#fff}
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-    a{color:inherit;text-decoration:none}
-    .container{width:min(1140px,calc(100% - 40px));margin:auto}
-    .nav-wrap{position:sticky;top:0;z-index:20;background:rgba(11,16,32,.86);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
-    .brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.5px}
-    .brand-logo{display:block;width:174px;height:68px;object-fit:contain;border-radius:6px}
-    .brand small{display:block;color:var(--muted);font:500 10px "DM Sans";letter-spacing:2px;text-transform:uppercase;margin-top:-3px}
-    .nav-links{display:flex;gap:30px;align-items:center;color:#d4daea;font-size:14px}
-    .nav-links a:hover{color:var(--cyan)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:12px;font-weight:700;font-size:14px;transition:.2s;border:1px solid transparent;cursor:pointer}
-    .btn-primary{background:linear-gradient(110deg,var(--purple),#6d5dfc);color:white;box-shadow:0 10px 30px rgba(139,92,246,.22)}
-    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(139,92,246,.34)}
-    .btn-outline{border-color:var(--line);color:var(--text);background:rgba(255,255,255,.03)}
-    .btn-outline:hover{border-color:var(--cyan);color:var(--cyan)}
-    .menu-btn{display:none;background:none;color:white;border:0;font-size:25px}
-    .hero{padding:104px 0 88px;position:relative;overflow:hidden}
-    .hero:before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:rgba(124,58,237,.17);filter:blur(100px);top:-230px;right:-100px;pointer-events:none}
-    .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:65px;align-items:center;position:relative}
-    .eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(56,217,230,.25);background:rgba(56,217,230,.07);padding:7px 12px;border-radius:99px;color:#9beaf0;font-size:12px;font-weight:700;letter-spacing:.7px;text-transform:uppercase}
-    .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
-    h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.12;letter-spacing:-1.5px}
-    h1{font-size:clamp(43px,5.7vw,70px);margin:24px 0 22px;max-width:690px}
-    .gradient{background:linear-gradient(100deg,#b99aff 8%,#69e6ed 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .hero-copy{font-size:17px;color:var(--muted);max-width:570px;line-height:1.8}
-    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
-    .trust-line{margin-top:30px;color:#8490a9;font-size:12px}
-    .visual{min-height:430px;position:relative;display:grid;place-items:center}
-    .orb{position:absolute;width:340px;height:340px;border-radius:50%;background:linear-gradient(135deg,rgba(139,92,246,.23),rgba(56,217,230,.12));filter:blur(1px);border:1px solid rgba(255,255,255,.08)}
-    .dashboard{width:min(100%,430px);position:relative;background:linear-gradient(145deg,rgba(25,36,65,.96),rgba(15,23,43,.96));border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:22px;box-shadow:0 35px 90px rgba(0,0,0,.42);transform:rotate(2deg)}
-    .dash-top{display:flex;justify-content:space-between;align-items:center;color:#c9d2e6;font-size:12px}
-    .live{color:#7ee8c1;background:rgba(34,197,94,.12);padding:5px 9px;border-radius:30px}
-    .dash-title{font:700 18px Manrope;margin:22px 0 5px}
-    .dash-sub{font-size:12px;color:var(--muted)}
-    .metric-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
-    .metric{background:rgba(255,255,255,.045);border:1px solid var(--line);padding:14px;border-radius:13px}
-    .metric span{display:block;color:var(--muted);font-size:11px}
-    .metric strong{font:800 25px Manrope;display:block;margin-top:4px}
-    .metric em{font-style:normal;color:#7ee8c1;font-size:11px}
-    .chart{height:125px;border-radius:13px;background:linear-gradient(180deg,rgba(139,92,246,.12),rgba(139,92,246,0));position:relative;overflow:hidden;border-bottom:1px solid rgba(139,92,246,.5)}
-    .chart svg{width:100%;height:100%}
-    .float-card{position:absolute;background:#f7f7ff;color:#11172a;border-radius:13px;padding:12px 16px;box-shadow:0 15px 40px rgba(0,0,0,.3);font-size:12px;font-weight:700}
-    .float-card b{display:block;font:800 20px Manrope;color:#6d4be8}
-    .float-one{top:44px;right:-14px}.float-two{bottom:42px;left:-22px}
-    section{padding:88px 0}
-    .section-head{text-align:center;max-width:670px;margin:0 auto 45px}
-    .kicker{color:var(--cyan);font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:800}
-    h2{font-size:clamp(32px,4vw,46px);margin:13px 0 15px}
-    .section-head p,.muted{color:var(--muted)}
-    .services{background:#0e1528}
-    .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-    .service-card{background:linear-gradient(155deg,#151f39,#10182c);border:1px solid var(--line);border-radius:18px;padding:25px 22px;transition:.25s}
-    .service-card:hover{transform:translateY(-6px);border-color:rgba(139,92,246,.65)}
-    .service-icon{width:47px;height:47px;border-radius:14px;background:rgba(139,92,246,.16);display:grid;place-items:center;font-size:22px;margin-bottom:22px}
-    .service-card h3{font-size:18px;letter-spacing:-.4px;margin-bottom:10px}
-    .service-card p{font-size:13px;color:var(--muted);line-height:1.75}
-    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
-    .about-art{min-height:340px;border:1px solid var(--line);border-radius:24px;background:radial-gradient(circle at 25% 25%,rgba(139,92,246,.3),transparent 38%),radial-gradient(circle at 80% 75%,rgba(56,217,230,.2),transparent 35%),#121b31;display:grid;place-items:center;position:relative;overflow:hidden}
-    .about-art:before,.about-art:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;width:260px;height:260px}
-    .about-art:after{width:360px;height:360px}
-    .art-logo{width:112px;height:112px;border-radius:30px;background:linear-gradient(135deg,var(--purple),var(--cyan));display:grid;place-items:center;color:#10172b;font:900 55px Manrope;z-index:1;box-shadow:0 20px 60px rgba(139,92,246,.3)}
-    .about-copy h2{text-align:left}
-    .about-copy p{color:var(--muted);margin:15px 0;line-height:1.85}
-    .check-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}
-    .check{font-size:13px;color:#dce3f3}.check:before{content:"✓";color:var(--cyan);font-weight:900;margin-right:9px}
-    .process{background:#0e1528}
-    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .step{padding:25px;border:1px solid var(--line);border-radius:17px;background:rgba(255,255,255,.025)}
-    .step-num{font:800 13px Manrope;color:var(--cyan);letter-spacing:1px}
-    .step h3{font-size:19px;margin:15px 0 9px;letter-spacing:-.4px}
-    .step p{font-size:13px;color:var(--muted)}
-    .cta{padding:78px 0}
-    .cta-box{border:1px solid rgba(185,154,255,.25);border-radius:25px;padding:55px 30px;text-align:center;background:radial-gradient(circle at 50% 0,rgba(139,92,246,.22),transparent 55%),#121a30}
-    .cta-box h2{max-width:650px;margin:0 auto 15px}
-    .cta-box p{color:var(--muted);margin-bottom:25px}
-    footer{border-top:1px solid var(--line);padding:30px 0;color:#8994ab;font-size:12px}
-    .footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
-    .footer-links{display:flex;gap:20px}
-    .footer-links a:hover{color:var(--cyan)}
-    @media(max-width:900px){.hero-grid,.about-grid{grid-template-columns:1fr;gap:35px}.visual{min-height:390px}.service-grid{grid-template-columns:repeat(2,1fr)}.about-art{min-height:280px}}
-    @media(max-width:650px){.container{width:min(100% - 30px,1140px)}nav{height:68px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#10182c;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-cta{display:none}.hero{padding:72px 0 55px}h1{font-size:44px}.hero-copy{font-size:15px}.visual{min-height:330px}.dashboard{padding:17px}.orb{width:260px;height:260px}.float-one{right:-3px;top:25px}.float-two{left:-4px;bottom:20px}.service-grid,.steps{grid-template-columns:1fr}.about-grid{gap:25px}section{padding:66px 0}.check-list{grid-template-columns:1fr}.cta-box{padding:40px 20px}.footer-row{align-items:flex-start;flex-direction:column}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Bhoom Ads | Your Growth. Our Strategy.</title>
+<meta name="description" content="Digital Bhoom Ads is a digital advertising agency running Google, Meta, YouTube, WhatsApp, Display, Location-Based and Shopping ads. Click. Connect. Convert.">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:title" content="Digital Bhoom Ads | Your Growth. Our Strategy.">
+<meta property="og:description" content="Strategic online advertising that connects your brand with the right customers.">
+<meta property="og:image" content="assets/digital-bhoom-ads-logo.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/digital-bhoom-ads-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--panel:#141414;--line:rgba(255,255,255,.1);--text:#f6f3ec;--muted:#a9a69d;--gold:#f5b301;--gold2:#ffd35a;--red:#e5192b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.container{width:min(1140px,calc(100% - 40px));margin:auto}
+.nav-wrap{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font:800 18px Manrope,sans-serif}
+.brand img{width:54px;height:54px;border-radius:12px}
+.nav-links{display:flex;gap:28px;font-size:14px;color:#ddd9cf}
+.nav-links a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:10px;font-weight:700;font-size:14px;border:1px solid transparent;transition:.2s;cursor:pointer}
+.btn-primary{background:linear-gradient(110deg,var(--gold),var(--gold2));color:#111}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(245,179,1,.28)}
+.btn-outline{border-color:var(--line);background:rgba(255,255,255,.03)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.menu-btn{display:none;background:none;color:#fff;border:0;font-size:26px}
+h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.12;letter-spacing:-1.2px}
+.gold{color:var(--gold)}
+.hero{padding:96px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(245,179,1,.12);filter:blur(110px);top:-220px;right:-80px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative}
+.tag{display:inline-block;border:1px solid rgba(245,179,1,.35);background:rgba(245,179,1,.07);color:var(--gold2);padding:7px 14px;border-radius:99px;font-size:13px;font-weight:700}
+h1{font-size:clamp(44px,6vw,72px);margin:22px 0}
+.hero p{color:var(--muted);font-size:17px;max-width:560px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.logo-card{position:relative;max-width:420px;margin:auto}
+.logo-card img{width:100%;border-radius:26px;border:1px solid rgba(245,179,1,.3);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(245,179,1,.12)}
+.chip{position:absolute;background:#f6f3ec;color:#111;font:800 15px Manrope;padding:10px 16px;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.chip.c1{top:28px;right:-16px}.chip.c2{bottom:90px;left:-20px}.chip.c3{bottom:20px;right:-10px;background:var(--red);color:#fff}
+section{padding:84px 0}
+.alt{background:#0f0f0f}
+.head{max-width:660px;margin:0 auto 44px;text-align:center}
+.head p,.muted{color:var(--muted)}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px 22px;transition:.25s}
+.card:hover{border-color:rgba(245,179,1,.6);transform:translateY(-4px)}
+.card h3{font-size:18px;letter-spacing:-.3px;margin-bottom:8px}
+.card p{font-size:13.5px;color:var(--muted)}
+.card.cta-card{background:linear-gradient(145deg,var(--gold),#d99a00);color:#111;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.card.cta-card p{color:#2a2000}
+.icon{width:44px;height:44px;border-radius:12px;background:rgba(245,179,1,.13);color:var(--gold);display:grid;place-items:center;font-size:20px;margin-bottom:18px}
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.about img{width:100%;max-width:400px;border-radius:24px;border:1px solid var(--line)}
+.about p{color:var(--muted);margin:14px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{border:1px solid var(--line);border-radius:16px;padding:24px;background:rgba(255,255,255,.025)}
+.step b{font:800 14px Manrope;color:var(--gold)}
+.step h3{font-size:20px;margin:12px 0 8px}
+.step p{font-size:13.5px;color:var(--muted)}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.why div{padding:18px 20px;border-left:3px solid var(--gold);background:var(--panel);border-radius:0 12px 12px 0;font-size:15px}
+.cta-box{border:1px solid rgba(245,179,1,.3);border-radius:24px;padding:56px 28px;text-align:center;background:radial-gradient(circle at 50% 0,rgba(245,179,1,.16),transparent 60%),#121212}
+.cta-box p{color:var(--muted);margin-bottom:26px}
+.cta-box .slogan{margin:26px 0 0;font:800 14px Manrope;letter-spacing:3px;color:var(--gold)}
+footer{border-top:1px solid var(--line);padding:34px 0;font-size:13px;color:var(--muted)}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot a:hover{color:var(--gold)}
+.foot-col{display:flex;flex-direction:column;gap:6px}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.5);transition:.2s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:32px;height:32px;fill:#fff}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:900px){.hero-grid,.about{grid-template-columns:1fr;gap:36px}.grid4,.steps{grid-template-columns:repeat(2,1fr)}.why{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){nav{height:68px}.menu-btn{display:block}.nav-cta{display:none}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#111;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.hero{padding:60px 0 50px}section{padding:62px 0}.grid4,.steps,.why{grid-template-columns:1fr}.chip.c1{right:0}.chip.c2{left:0}.chip.c3{right:0}.cta-box{padding:40px 20px}}
+</style>
 </head>
 <body>
-  <div class="nav-wrap">
-    <div class="container">
-      <nav>
-        <a class="brand" href="#home" aria-label="Digital Bhoom Ads home">
-          <img class="brand-logo" src="assets/digital-bhoom-ads-logo.jpg" alt="Digital Bhoom Ads official gold and black logo">
-        </a>
-        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
-        <div class="nav-links" id="navLinks">
-          <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">Our Process</a><a href="#contact">Contact</a>
-        </div>
-        <a class="btn btn-primary nav-cta" href="#contact">Let's Talk <span>↗</span></a>
-      </nav>
+<div class="nav-wrap"><div class="container"><nav>
+  <a class="brand" href="#home" aria-label="Digital Bhoom Ads home"><img src="assets/digital-bhoom-ads-logo.png" alt="Digital Bhoom Ads logo"><span>Digital Bhoom Ads</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+  <div class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#services">What we do</a><a href="#about">About</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></div>
+  <a class="btn btn-primary nav-cta" href="https://wa.me/917569892177" target="_blank" rel="noopener">Get started today</a>
+</nav></div></div>
+
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+  <div>
+    <span class="tag">Click. Connect. Convert.</span>
+    <h1>Your growth.<br><span class="gold">Our strategy.</span></h1>
+    <p>At Digital Bhoom Ads, we believe every business deserves to be seen, heard, and chosen online. We combine creative thinking, audience targeting and data-driven campaigns to connect your brand with the right customers.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://wa.me/917569892177" target="_blank" rel="noopener">Get started today</a>
+      <a class="btn btn-outline" href="#services">See what we do</a>
     </div>
   </div>
+  <div class="logo-card">
+    <img src="assets/digital-bhoom-ads-logo.png" alt="Digital Bhoom Ads gold and black logo">
+    <div class="chip c1">Click.</div><div class="chip c2">Connect.</div><div class="chip c3">Convert.</div>
+  </div>
+</div></section>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow"><span class="dot"></span> Your growth partner in digital</div>
-          <h1>Grow smarter.<br><span class="gradient">Scale with confidence.</span></h1>
-          <p class="hero-copy">Digital Bhoom Ads helps Indian businesses attract relevant customers through Google Ads, PPC management, lead generation and social media marketing. We combine clear strategy, careful campaign management and transparent reporting to support measurable business growth.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#contact">Get a Free Consultation <span>↗</span></a>
-            <a class="btn btn-outline" href="#services">Explore Services</a>
-          </div>
-          <p class="trust-line">Based in Kadapa, Andhra Pradesh · Working with ambitious businesses</p>
-        </div>
-        <div class="visual" aria-label="Illustrative campaign performance dashboard">
-          <div class="orb"></div>
-          <div class="dashboard">
-            <div class="dash-top"><span>CAMPAIGN OVERVIEW</span><span class="live">● Performance view</span></div>
-            <div class="dash-title">Your growth, in focus</div>
-            <div class="dash-sub">A smarter approach to digital advertising</div>
-            <div class="metric-row">
-              <div class="metric"><span>Campaign strategy</span><strong>01</strong><em>Built around your goals</em></div>
-              <div class="metric"><span>Optimization</span><strong>24/7</strong><em>Continuous improvement</em></div>
-            </div>
-            <div class="chart">
-              <svg viewBox="0 0 380 125" preserveAspectRatio="none" aria-hidden="true">
-                <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9b78ff" stop-opacity=".5"/><stop offset="1" stop-color="#9b78ff" stop-opacity="0"/></linearGradient></defs>
-                <path d="M0 103 C28 95 35 90 60 92 S100 76 125 82 S160 53 188 65 S225 42 250 50 S288 26 315 35 S350 12 380 17 L380 125 L0 125Z" fill="url(#area)"/>
-                <path d="M0 103 C28 95 35 90 60 92 S100 76 125 82 S160 53 188 65 S225 42 250 50 S288 26 315 35 S350 12 380 17" fill="none" stroke="#a88aff" stroke-width="3"/>
-              </svg>
-            </div>
-          </div>
-          <div class="float-card float-one"><b>Ads</b>Reach the right audience</div>
-          <div class="float-card float-two"><b>Leads</b>Focus on real opportunities</div>
-        </div>
-      </div>
-    </section>
+<section class="alt" id="services"><div class="container">
+  <div class="head"><h2>Advertising across <span class="gold">every platform</span> your customers use</h2><p>Digital advertising solutions built around where your audience spends time.</p></div>
+  <div class="grid4">
+    <article class="card"><div class="icon">⌕</div><h3>Google Search Ads</h3><p>Appear when people search for what you offer.</p></article>
+    <article class="card"><div class="icon">f</div><h3>Meta Ads</h3><p>Facebook and Instagram campaigns that reach the right audience.</p></article>
+    <article class="card"><div class="icon">▶</div><h3>YouTube Advertising</h3><p>Video ads that build visibility and recall.</p></article>
+    <article class="card"><div class="icon">✆</div><h3>WhatsApp Ads &amp; Marketing</h3><p>Turn ad clicks into direct conversations.</p></article>
+    <article class="card"><div class="icon">▣</div><h3>Display Advertising</h3><p>Keep your brand in front of potential customers across the web.</p></article>
+    <article class="card"><div class="icon">⌖</div><h3>Location-Based Advertising</h3><p>Reach people near your business or service area.</p></article>
+    <article class="card"><div class="icon">◇</div><h3>Google Shopping Ads</h3><p>Show your products to shoppers ready to buy.</p></article>
+    <article class="card cta-card"><div><h3>Not sure where to start?</h3><p>Tell us your goals and we’ll suggest the right mix.</p></div><a class="btn" style="background:#111;color:var(--gold2)" href="https://wa.me/917569892177" target="_blank" rel="noopener">Message us</a></article>
+  </div>
+</div></section>
 
-    <section class="services" id="services">
-      <div class="container">
-        <div class="section-head"><div class="kicker">What we do</div><h2>Digital marketing that moves <span class="gradient">business forward.</span></h2><p>Practical, performance-focused services designed to help you reach the right people and turn attention into action.</p></div>
-        <div class="service-grid">
-          <article class="service-card"><div class="service-icon">⌕</div><h3>Google Ads</h3><p>Reach high-intent customers on Google Search with carefully structured campaigns and relevant messaging.</p></article>
-          <article class="service-card"><div class="service-icon">↗</div><h3>PPC Management</h3><p>Plan, manage and optimize paid campaigns with a focus on smarter budgets and meaningful outcomes.</p></article>
-          <article class="service-card"><div class="service-icon">◎</div><h3>Lead Generation</h3><p>Build campaigns that attract enquiries from the audiences most likely to need your products or services.</p></article>
-          <article class="service-card"><div class="service-icon">✳</div><h3>Social Media Marketing</h3><p>Strengthen your online presence with thoughtful social media strategy, content and campaign support.</p></article>
-        </div>
-      </div>
-    </section>
+<section id="about"><div class="container about">
+  <img src="assets/digital-bhoom-ads-logo.png" alt="Digital Bhoom Ads logo">
+  <div>
+    <h2>Your growth. <span class="gold">Our strategy.</span></h2>
+    <p>We are a digital marketing and advertising agency focused on helping businesses grow through strategic online advertising. We combine creative thinking, audience targeting and data-driven campaign strategies to connect your brand with the right customers.</p>
+    <p>From increasing brand visibility to generating quality leads and driving customer engagement, we help businesses make their digital presence work towards real business goals.</p>
+  </div>
+</div></section>
 
-    <section id="about">
-      <div class="container about-grid">
-        <div class="about-art"><div class="art-logo">D</div></div>
-        <div class="about-copy">
-          <div class="kicker">About Digital Bhoom Ads</div>
-          <h2>Big-picture thinking.<br><span class="gradient">Detail-driven execution.</span></h2>
-          <p>Digital Bhoom Ads is a digital marketing agency based in Kadapa, Andhra Pradesh. We help businesses make the most of digital channels through clear strategy, focused campaigns and ongoing optimization.</p>
-          <p>Whether your goal is more qualified enquiries, stronger visibility or a more consistent digital presence, we start by understanding your business and what success means to you.</p>
-          <div class="check-list"><div class="check">Goal-focused strategy</div><div class="check">Clear communication</div><div class="check">Performance mindset</div><div class="check">Continuous optimization</div></div>
-        </div>
-      </div>
-    </section>
+<section class="alt" id="approach"><div class="container">
+  <div class="head"><h2>Understand. Strategize. Advertise. <span class="gold">Grow.</span></h2><p>We understand your business goals, identify your target audience, develop the right advertising strategy, and continuously optimize campaigns to improve performance.</p></div>
+  <div class="steps">
+    <article class="step"><b>1</b><h3>Understand</h3><p>Your business, your goals and what success means to you.</p></article>
+    <article class="step"><b>2</b><h3>Strategize</h3><p>The right audience, platforms and messaging for your goals.</p></article>
+    <article class="step"><b>3</b><h3>Advertise</h3><p>Launch focused campaigns on the platforms that fit.</p></article>
+    <article class="step"><b>4</b><h3>Grow</h3><p>Monitor results and keep optimizing to improve performance.</p></article>
+  </div>
+</div></section>
 
-    <section class="process" id="process">
-      <div class="container">
-        <div class="section-head"><div class="kicker">How we work</div><h2>A simple process. <span class="gradient">A sharper direction.</span></h2><p>Good marketing starts with understanding your business, then making every step count.</p></div>
-        <div class="steps">
-          <article class="step"><div class="step-num">01 / DISCOVER</div><h3>Understand your goals</h3><p>We learn about your business, audience, offer and the outcomes you want to achieve.</p></article>
-          <article class="step"><div class="step-num">02 / STRATEGIZE</div><h3>Build the right plan</h3><p>We recommend channels, campaign structure and messaging aligned with your priorities.</p></article>
-          <article class="step"><div class="step-num">03 / OPTIMIZE</div><h3>Learn and improve</h3><p>We review performance, identify opportunities and refine campaigns over time.</p></article>
-        </div>
-      </div>
-    </section>
+<section id="why"><div class="container">
+  <div class="head"><h2>Why choose <span class="gold">Digital Bhoom Ads?</span></h2></div>
+  <div class="why">
+    <div>Strategic audience targeting</div><div>Platform-focused advertising solutions</div><div>Campaign planning based on business goals</div>
+    <div>Performance monitoring and optimization</div><div>Customized strategies for different businesses</div><div>A growth-focused approach</div>
+  </div>
+</div></section>
 
+<section class="alt" id="contact"><div class="container"><div class="cta-box">
+  <h2>Let’s grow your business <span class="gold">together</span></h2>
+  <p>Your next customer is online. Let’s help them discover your business.</p>
+  <div class="actions" style="justify-content:center;margin-top:0">
+    <a class="btn btn-primary" href="https://wa.me/917569892177" target="_blank" rel="noopener">Get started today</a>
+    <a class="btn btn-outline" href="mailto:digitalbhoomads@gmail.com">Email us</a>
+  </div>
+  <p class="slogan">CLICK. CONNECT. CONVERT.</p>
+</div></div></section>
+</main>
 
-    <section id="industries">
-      <div class="container">
-        <div class="section-head"><div class="kicker">Who we help</div><h2>Marketing built around <span class="gradient">your business goals.</span></h2><p>We work with Indian businesses that want a more structured approach to attracting and converting potential customers.</p></div>
-        <div class="service-grid">
-          <article class="service-card"><div class="service-icon">⌂</div><h3>Local Services</h3><p>Calls, quote requests and service-area enquiries for businesses serving local communities.</p></article>
-          <article class="service-card"><div class="service-icon">▣</div><h3>Education</h3><p>Campaigns designed to attract relevant course and admissions enquiries.</p></article>
-          <article class="service-card"><div class="service-icon">⌖</div><h3>Real Estate</h3><p>Audience-focused campaigns for property and project enquiries.</p></article>
-          <article class="service-card"><div class="service-icon">◇</div><h3>B2B Businesses</h3><p>Lead generation strategies for companies seeking relevant business enquiries.</p></article>
-        </div>
-      </div>
-    </section>
-    <section id="commitments">
-      <div class="container">
-        <div class="section-head"><div class="kicker">Our commitments</div><h2>Clear expectations. <span class="gradient">Transparent delivery.</span></h2><p>Our responsibility is to manage the agreed marketing work professionally and communicate what the data tells us.</p></div>
-        <div class="steps">
-          <article class="step"><div class="step-num">01 / MANAGEMENT</div><h3>Responsible campaign care</h3><p>We plan, build, monitor and optimize campaigns within the agreed scope.</p></article>
-          <article class="step"><div class="step-num">02 / REPORTING</div><h3>Clear performance reports</h3><p>We explain campaign activity, tracked enquiries, performance trends and next steps.</p></article>
-          <article class="step"><div class="step-num">03 / COMMUNICATION</div><h3>Open communication</h3><p>We seek approvals, flag issues and discuss meaningful changes before acting.</p></article>
-        </div>
-      </div>
-    </section>
-\n    <section class="cta" id="contact">
-      <div class="container">
-        <div class="cta-box">
-          <div class="kicker">Ready when you are</div>
-          <h2>Let's make your next move <span class="gradient">your best one.</span></h2>
-          <p>Tell us about your business and growth goals. We'll discuss whether our services are a good fit and outline a practical next step.</p>
-          <a class="btn btn-primary" href="mailto:#contact">Start a Conversation <span>↗</span></a>
-          <p style="font-size:12px;margin:17px 0 0">Kadapa, Andhra Pradesh, India</p>
-        </div>
-      </div>
-    </section>
-  </main>
+<footer><div class="container foot">
+  <div class="foot-col"><strong style="color:var(--text)">Digital Bhoom Ads</strong><span>© <span id="year"></span> Digital Bhoom Ads. All rights reserved.</span><span>Kadapa, Andhra Pradesh, India</span></div>
+  <div class="foot-col"><a href="tel:+917569892177">7569892177</a><a href="mailto:digitalbhoomads@gmail.com">digitalbhoomads@gmail.com</a></div>
+  <div class="foot-col"><a href="https://www.instagram.com/digital_bhoom_ads?lqvp=MXZtdW4wNm40Mjh4cg==" target="_blank" rel="noopener">Instagram: @digital_bhoom_ads</a><a href="https://www.facebook.com/share/1CxndEc7wo/" target="_blank" rel="noopener">Facebook: Digital Bhoom Ads</a></div>
+</div></footer>
 
-  <footer>
-    <div class="container footer-row">
-      <div>© <span id="year"></span> Digital Bhoom Ads. All rights reserved.</div>
-      <div class="footer-links"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div>
-      <div>Grow smarter. Scale faster.</div>
-    </div>
-  </footer>
-  <script>
-    const menuBtn=document.getElementById('menuBtn');
-    const navLinks=document.getElementById('navLinks');
-    menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
-    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
-    document.getElementById('year').textContent=new Date().getFullYear();
-  </script>
+<a class="wa" href="https://wa.me/917569892177" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.4 4 15.03c0 2.12.55 4.18 1.6 6L4 29l8.17-1.57a12 12 0 0 0 3.87.64C22.67 28.07 28 22.67 28 16.03 28 9.4 22.67 3 16.04 3zm0 22.04c-1.2 0-2.38-.32-3.4-.93l-.5-.3-4.85.93.95-4.72-.32-.52a10 10 0 0 1-1.54-5.37c0-5.53 4.5-10.03 10.06-10.03 5.53 0 10.03 4.5 10.03 10.03 0 5.5-4.5 8.91-9.43 8.91zm5.5-7.5c-.3-.15-1.79-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.95 1.18-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.65-.93-2.25-.25-.58-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.1 3.2 5.08 4.5.7.3 1.26.48 1.7.62.72.23 1.37.2 1.88.12.57-.09 1.79-.73 2.04-1.44.25-.7.25-1.3.18-1.44-.08-.13-.28-.2-.58-.35z"/></svg></a>
+
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
